@@ -1,0 +1,87 @@
+========================================
+OSS/BSS PROJECT - UBUNTU SIMPLE STEPS
+========================================
+
+STEP 1: Check where you are
+----------------------------
+Run this command:
+    pwd
+
+You should see something like:
+    /home/username/project-name
+    or
+    /home/username/Downloads/Kiro
+
+STEP 2: Check if directories exist
+-----------------------------------
+Run this command:
+    ls -la
+
+You should see these folders:
+    infra/
+    services/
+    docs/
+    frontend/
+
+If you DON'T see these folders, you're in the wrong directory!
+
+STEP 3: Navigate to the correct directory
+------------------------------------------
+If you're not in the right place, use:
+    cd /path/to/project
+
+For example:
+    cd ~/Downloads/Kiro
+    or
+    cd ~/Desktop/project-name
+
+STEP 4: Run the check script
+-----------------------------
+    chmod +x ubuntu_check.sh
+    ./ubuntu_check.sh
+
+This will tell you if everything is in the right place.
+
+STEP 5: If check passes, run setup
+-----------------------------------
+    chmod +x ubuntu_setup.sh
+    ./ubuntu_setup.sh
+
+========================================
+ALTERNATIVE: Manual Commands
+========================================
+
+If scripts don't work, run these commands one by one:
+
+1. Go to the infra/local directory:
+    cd infra/local
+
+2. Copy the environment file:
+    cp .env.example .env
+
+3. Start Docker services:
+    docker-compose up -d
+
+4. Wait 60 seconds:
+    sleep 60
+
+5. Check status:
+    docker-compose ps
+
+========================================
+TROUBLESHOOTING
+========================================
+
+ERROR: "No such file or directory"
+FIX: You're in the wrong directory. Use 'pwd' to check where you are.
+
+ERROR: "Permission denied"
+FIX: Run: sudo usermod -aG docker $USER
+     Then log out and log back in.
+
+ERROR: "docker: command not found"
+FIX: Install Docker first:
+     sudo apt update
+     sudo apt install -y docker.io docker-compose
+
+========================================

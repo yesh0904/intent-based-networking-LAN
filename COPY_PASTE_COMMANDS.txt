@@ -1,0 +1,164 @@
+========================================
+COPY & PASTE THESE COMMANDS IN UBUNTU
+========================================
+
+PART 1: INSTALL DOCKER (ONE-TIME ONLY)
+========================================
+
+Step 1: Update system
+
+sudo apt update
+
+Step 2: Install prerequisites
+
+sudo apt install -y ca-certificates curl gnupg lsb-release
+
+Step 3: Add Docker's official GPG key
+
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+Step 4: Add Docker repository
+
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+Step 5: Install Docker
+
+sudo apt update
+
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-compose-plugin
+
+Step 6: Start Docker
+
+sudo systemctl start docker
+
+sudo systemctl enable docker
+
+Step 7: Add your user to docker group
+
+sudo usermod -aG docker $USER
+
+*** IMPORTANT: LOG OUT AND LOG BACK IN NOW ***
+
+After logging back in, verify:
+
+docker --version
+
+docker compose version
+
+
+========================================
+PART 2: START THE PROJECT
+========================================
+
+Navigate to your project folder (change path as needed):
+
+cd ~/Downloads/Kiro
+
+OR
+
+cd ~/Desktop/project-folder
+
+
+Then run:
+
+cd infra/local
+
+cp .env.example .env
+
+docker-compose up -d
+
+sleep 60
+
+docker-compose ps
+
+
+========================================
+PART 3: OPEN IN BROWSER
+========================================
+
+Grafana:    http://localhost:3000
+            (username: admin, password: admin)
+
+Prometheus: http://localhost:9090
+
+Frontend:   http://localhost:8080
+
+
+========================================
+PART 4: TEST APIS
+========================================
+
+curl http://localhost:8001/api/customers
+
+curl http://localhost:8002/api/catalog
+
+curl http://localhost:8003/api/orders
+
+
+========================================
+PART 5: RUN COMPLETE DEMO
+========================================
+
+cd ../..
+
+./FINAL_EXECUTION_GUIDE.sh
+
+
+========================================
+TO STOP EVERYTHING
+========================================
+
+cd infra/local
+
+docker-compose down
+
+
+========================================
+TO START AGAIN
+========================================
+
+cd infra/local
+
+docker-compose up -d
+
+
+========================================
+TO RESTART FROM SCRATCH
+========================================
+
+cd infra/local
+
+docker-compose down -v
+
+docker-compose up -d
+
+
+========================================
+TROUBLESHOOTING
+========================================
+
+If you get "permission denied":
+
+sudo usermod -aG docker $USER
+
+Then log out and log back in.
+
+
+If port is already in use:
+
+sudo lsof -i :8080
+
+sudo kill -9 <PID>
+
+
+To view logs:
+
+cd infra/local
+
+docker-compose logs
+
+
+========================================
+THAT'S IT!
+========================================
