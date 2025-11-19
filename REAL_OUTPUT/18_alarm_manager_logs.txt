@@ -1,0 +1,51 @@
+time="2025-11-18T22:51:49+05:30" level=warning msg="/Users/sravankumar/Desktop/Kiro/infra/local/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:09] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:24] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'warning', 'type': 'service_down', 'message': 'Service Down detected', 'source': 'device-8', 'service_instance_id': 3, 'timestamp': '2025-11-18T17:18:24.947326', 'metrics': {'cpu_usage': 66.27771010229691, 'memory_usage': 82.42692373034726, 'disk_usage': 3.7585799969846456}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(3) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:39] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:18:50] "GET /health HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:54] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'warning', 'type': 'network_latency', 'message': 'Network Latency detected', 'source': 'device-1', 'service_instance_id': 3, 'timestamp': '2025-11-18T17:18:54.957057', 'metrics': {'cpu_usage': 62.58065862225705, 'memory_usage': 7.418575565557228, 'disk_usage': 8.731119626782746}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(3) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'request_id': 'onap-787164b94295', 'order_id': 3, 'service_id': 1, 'error': 'Deployment timeout', 'timestamp': '2025-11-18T17:18:55.851212'}
+oss-alarm-manager  | INFO:__main__:Alarm 35 stored and correlated
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:09] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:24] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'info', 'type': 'cpu_high', 'message': 'Cpu High detected', 'source': 'device-5', 'service_instance_id': 3, 'timestamp': '2025-11-18T17:19:24.964990', 'metrics': {'cpu_usage': 25.24270327339162, 'memory_usage': 64.4652396674076, 'disk_usage': 92.7341674548109}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(3) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:30] "GET /api/alarms HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:31] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:39] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:54] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'major', 'type': 'memory_high', 'message': 'Memory High detected', 'source': 'device-6', 'service_instance_id': 1, 'timestamp': '2025-11-18T17:19:54.975052', 'metrics': {'cpu_usage': 79.03141963180117, 'memory_usage': 86.31151596008266, 'disk_usage': 67.3063772923042}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(1) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:09] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:24] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'info', 'type': 'disk_full', 'message': 'Disk Full detected', 'source': 'device-5', 'service_instance_id': 4, 'timestamp': '2025-11-18T17:20:24.979960', 'metrics': {'cpu_usage': 46.827972970064145, 'memory_usage': 66.73920067851826, 'disk_usage': 82.83618099687091}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(4) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:39] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:54] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'warning', 'type': 'network_latency', 'message': 'Network Latency detected', 'source': 'device-7', 'service_instance_id': None, 'timestamp': '2025-11-18T17:20:54.982748', 'metrics': {'cpu_usage': 85.5429608621673, 'memory_usage': 39.73382225343695, 'disk_usage': 26.88717215873876}}
+oss-alarm-manager  | INFO:__main__:Alarm 39 stored and correlated
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/alarms?limit=10 HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:09] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:24] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:__main__:Processing alarm: {'severity': 'info', 'type': 'service_down', 'message': 'Service Down detected', 'source': 'device-2', 'service_instance_id': 4, 'timestamp': '2025-11-18T17:21:24.987105', 'metrics': {'cpu_usage': 66.49817545354318, 'memory_usage': 83.88350635094966, 'disk_usage': 96.02248994401967}}
+oss-alarm-manager  | ERROR:__main__:Alarm processing error: insert or update on table "alarms" violates foreign key constraint "alarms_service_instance_id_fkey"
+oss-alarm-manager  | DETAIL:  Key (service_instance_id)=(4) is not present in table "service_instances".
+oss-alarm-manager  | 
+oss-alarm-manager  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:39] "GET /metrics HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/alarms?limit=10 HTTP/1.1" 200 -
+oss-alarm-manager  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /metrics HTTP/1.1" 200 -

@@ -1,0 +1,51 @@
+time="2025-11-18T22:51:49+05:30" level=warning msg="/Users/sravankumar/Desktop/Kiro/infra/local/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:18:50] "GET /health HTTP/1.1" 200 -
+oss-order-service  | INFO:__main__:Order 3 created for customer 1
+oss-order-service  | INFO:__main__:ONAP orchestration triggered: onap-787164b94295
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:18:50] "[35m[1mPOST /api/orders HTTP/1.1[0m" 201 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:00] "GET /api/orders/1 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:00] "GET /api/orders HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:30] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:58] "GET /api/orders HTTP/1.1" 200 -
+oss-order-service  | INFO:__main__:Order 4 created for customer 2
+oss-order-service  | INFO:__main__:ONAP orchestration triggered: onap-881c69262a97
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:58] "[35m[1mPOST /api/orders HTTP/1.1[0m" 201 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:20:08] "GET /api/orders/3 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:57] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orders HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orders/1 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orders/2 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orders/3 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orders/4 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:12] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:27] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:42] "GET /metrics HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orders HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orders/1 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orders/2 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orders/3 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orders/4 HTTP/1.1" 200 -
+oss-order-service  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /metrics HTTP/1.1" 200 -

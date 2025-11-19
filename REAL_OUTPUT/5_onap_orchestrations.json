@@ -1,0 +1,38 @@
+[
+    {
+        "created_at": "2025-11-18T17:05:25.374634",
+        "customer_id": 1,
+        "deployment_id": "vnf-3cd05efc",
+        "order_id": 1,
+        "request_id": "onap-0df4787ceef5",
+        "service_id": 1,
+        "status": "completed"
+    },
+    {
+        "created_at": "2025-11-18T17:13:49.795094",
+        "customer_id": 1,
+        "deployment_id": "vnf-274cbabb",
+        "order_id": 2,
+        "request_id": "onap-bdf64ec96b66",
+        "service_id": 1,
+        "status": "completed"
+    },
+    {
+        "created_at": "2025-11-18T17:18:50.849830",
+        "customer_id": 1,
+        "error": "Deployment timeout",
+        "order_id": 3,
+        "request_id": "onap-787164b94295",
+        "service_id": 1,
+        "status": "failed"
+    },
+    {
+        "created_at": "2025-11-18T17:19:58.136215",
+        "customer_id": 2,
+        "deployment_id": "vnf-42bb86ab",
+        "order_id": 4,
+        "request_id": "onap-881c69262a97",
+        "service_id": 2,
+        "status": "completed"
+    }
+]

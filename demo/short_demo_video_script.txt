@@ -1,0 +1,339 @@
+=================================================================
+OSS/BSS PROTOTYPE - VIDEO DEMO SCRIPT (5-10 Minutes)
+=================================================================
+
+This script is optimized for recording a demo video for assessment
+submission. Follow this structure for a professional presentation.
+
+=================================================================
+VIDEO STRUCTURE
+=================================================================
+
+SLIDE 1: Title (10 seconds)
+SLIDE 2-3: Architecture (60 seconds)
+SLIDE 4-7: Live Demo (6 minutes)
+SLIDE 8-9: Results (60 seconds)
+SLIDE 10: Conclusion (30 seconds)
+
+TOTAL: 8-10 minutes
+
+=================================================================
+SCRIPT WITH SPEAKER NOTES
+=================================================================
+
+-------------------------------------------------------------------
+[SLIDE 1: TITLE SLIDE]
+Duration: 10 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- Project title: "Open Source OSS/BSS Prototype"
+- Subtitle: "End-to-End Telecom Service Orchestration"
+- Student name and course
+
+SAY:
+"Hello, I'm [Your Name], and today I'll demonstrate a complete
+OSS/BSS prototype for telecom service orchestration and assurance."
+
+-------------------------------------------------------------------
+[SLIDE 2: ARCHITECTURE OVERVIEW]
+Duration: 30 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- High-level architecture diagram
+- Three layers: BSS, OSS, Infrastructure
+
+SAY:
+"The system consists of three layers. The BSS layer handles customer
+orders and billing. The OSS layer manages service orchestration
+through ONAP and monitors network health. The infrastructure layer
+provides event streaming via Kafka and data persistence with PostgreSQL."
+
+-------------------------------------------------------------------
+[SLIDE 3: TECHNOLOGY STACK]
+Duration: 30 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- Backend: Python, Flask
+- Frontend: React
+- Infrastructure: Docker, Kafka, PostgreSQL
+- Monitoring: Prometheus, Grafana
+
+SAY:
+"We use Python microservices with Flask, a React frontend, and
+industry-standard tools like Kafka for messaging and Prometheus
+for monitoring. Everything runs in Docker containers for easy
+deployment."
+
+-------------------------------------------------------------------
+[SLIDE 4: DEMO - SYSTEM STATUS]
+Duration: 45 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Terminal showing `docker-compose ps`
+2. All services showing "Up" status
+
+SAY:
+"Let me show you the system running. Here we have 15 containers:
+eight microservices, PostgreSQL database, Kafka cluster, Prometheus,
+Grafana, and the frontend dashboard. All services are healthy and
+ready."
+
+SHOW:
+- Scroll through service list
+- Highlight key services
+
+-------------------------------------------------------------------
+[SLIDE 5: DEMO - DASHBOARD]
+Duration: 60 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Open http://localhost:8080
+2. Show service catalog
+3. Show customer selection
+
+SAY:
+"This is the customer-facing dashboard. Users can select from our
+service catalog, which includes 5G network slices, VoLTE services,
+IoT connectivity, and edge computing. Each service has defined
+pricing and SLA targets."
+
+SHOW:
+- Navigate through dropdown menus
+- Highlight service prices
+
+-------------------------------------------------------------------
+[SLIDE 6: DEMO - ORDER CREATION]
+Duration: 90 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Select "Acme Corporation"
+2. Select "5G Network Slice"
+3. Click "Create Order"
+4. Watch status change: pending → orchestrating → completed
+
+SAY:
+"Let's create an order. I'll select Acme Corporation as the customer
+and order a 5G network slice. When I click Create Order, several
+things happen automatically:
+
+First, the order service creates a database record.
+Second, it triggers ONAP orchestration.
+Third, it publishes an event to Kafka.
+
+Watch the status change in real-time. It starts as 'pending',
+moves to 'orchestrating' as ONAP processes it, and after about
+10 seconds, becomes 'completed' when the service is deployed."
+
+SHOW:
+- Real-time status updates
+- Order details appearing
+
+-------------------------------------------------------------------
+[SLIDE 7: DEMO - BACKEND VERIFICATION]
+Duration: 90 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Terminal: curl order API
+2. Terminal: curl ONAP API
+3. Terminal: curl alarms API
+
+SAY:
+"Let me verify what happened behind the scenes. First, I'll query
+the order service API to see the order details, including the ONAP
+request ID.
+
+Next, I'll check the ONAP integration service to see the orchestration
+status and deployment ID.
+
+Finally, I'll query the alarm manager to see monitoring alarms being
+processed. The monitoring simulator generates SNMP-style alarms every
+30 seconds, and the alarm manager correlates them for SLA evaluation."
+
+SHOW:
+- JSON responses
+- Highlight key fields
+
+-------------------------------------------------------------------
+[SLIDE 8: DEMO - MONITORING DASHBOARDS]
+Duration: 60 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Open Grafana (http://localhost:3000)
+2. Show "OSS/BSS Service Health" dashboard
+3. Highlight metrics
+
+SAY:
+"Here's our Grafana dashboard showing real-time metrics. We can see
+total orders created, active alarms by severity, ONAP orchestrations,
+and SLA violations. All metrics are collected by Prometheus from
+each microservice."
+
+SHOW:
+- Pan across dashboard panels
+- Point out specific metrics
+
+-------------------------------------------------------------------
+[SLIDE 9: DEMO - KAFKA EVENT STREAMING]
+Duration: 45 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Terminal: list Kafka topics
+2. Terminal: consume messages from monitoring.alarms
+
+SAY:
+"Kafka provides the event backbone. We have six topics for different
+event types: order creation, service deployment, monitoring alarms,
+correlated alarms, and service status updates. Let me show you
+actual alarm messages flowing through the system."
+
+SHOW:
+- Kafka topics list
+- Live messages scrolling
+
+-------------------------------------------------------------------
+[SLIDE 10: DEMO - INTEGRATION TEST]
+Duration: 45 seconds
+-------------------------------------------------------------------
+
+SCREEN RECORDING:
+1. Terminal: ./integration_smoke_test.sh
+2. Show test passing
+
+SAY:
+"Finally, I'll run our automated integration test. This verifies
+the complete end-to-end workflow: creating an order, triggering
+orchestration, processing alarms, and updating service status.
+All tests pass, confirming the system works correctly."
+
+SHOW:
+- Test output with checkmarks
+- Success message
+
+-------------------------------------------------------------------
+[SLIDE 11: RESULTS & METRICS]
+Duration: 30 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- Bullet points of achievements
+- Performance metrics
+
+SAY:
+"In summary, we've successfully implemented:
+- Complete OSS/BSS workflow with 8 microservices
+- ONAP orchestration integration
+- Real-time event streaming with Kafka
+- Alarm management and SLA assurance
+- Comprehensive monitoring with Prometheus and Grafana
+- Automated testing
+
+The system processes orders in under 10 seconds and handles
+monitoring alarms in real-time."
+
+-------------------------------------------------------------------
+[SLIDE 12: DEPLOYMENT OPTIONS]
+Duration: 30 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- Local deployment (Docker Compose)
+- AWS deployment (Terraform)
+- Resource requirements
+
+SAY:
+"The system supports two deployment modes. For development and demos,
+we use Docker Compose on a single VM with 8-16 GB RAM. For production,
+we provide Terraform templates for AWS deployment using ECS, RDS,
+and MSK with multi-AZ high availability."
+
+-------------------------------------------------------------------
+[SLIDE 13: CONCLUSION]
+Duration: 30 seconds
+-------------------------------------------------------------------
+
+ON SCREEN:
+- Key achievements
+- Future enhancements
+- Thank you
+
+SAY:
+"This prototype demonstrates a production-ready OSS/BSS architecture
+using industry-standard tools and best practices. Future enhancements
+could include full ONAP integration, machine learning for SLA
+prediction, and advanced alarm correlation.
+
+Thank you for watching. I'm happy to answer any questions."
+
+=================================================================
+RECORDING TIPS
+=================================================================
+
+BEFORE RECORDING:
+1. Close unnecessary applications
+2. Clear browser history and bookmarks bar
+3. Set terminal to readable font size (14-16pt)
+4. Test audio levels
+5. Prepare all commands in a script
+6. Do a dry run
+
+DURING RECORDING:
+1. Speak clearly and at moderate pace
+2. Pause between sections
+3. Use mouse to highlight important items
+4. If you make a mistake, pause and restart that section
+5. Keep energy level consistent
+
+AFTER RECORDING:
+1. Review for audio/video quality
+2. Add captions if possible
+3. Export in HD (1080p)
+4. Keep file size under 500 MB
+
+RECOMMENDED TOOLS:
+- Screen recording: OBS Studio, QuickTime, or Zoom
+- Video editing: iMovie, DaVinci Resolve, or Camtasia
+- Audio: Use external microphone if available
+
+=================================================================
+BACKUP PLAN (if live demo fails)
+=================================================================
+
+If services aren't responding during recording:
+
+1. PAUSE recording
+2. Run: docker-compose restart
+3. Wait 60 seconds
+4. Verify health: curl http://localhost:8003/health
+5. RESUME recording from last good point
+
+If specific service fails:
+- Show logs: docker-compose logs <service>
+- Explain what should happen
+- Show screenshots of working system
+
+=================================================================
+VIDEO CHECKLIST
+=================================================================
+
+Before submitting, verify:
+- [ ] Video is 5-10 minutes long
+- [ ] Audio is clear and audible
+- [ ] Screen content is readable
+- [ ] All demo steps completed successfully
+- [ ] Introduction and conclusion included
+- [ ] Student name mentioned
+- [ ] File format is MP4 or MOV
+- [ ] File size is reasonable (<500 MB)
+
+=================================================================
+END OF VIDEO SCRIPT
+=================================================================

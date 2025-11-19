@@ -1,0 +1,57 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 1078.0
+python_gc_objects_collected_total{generation="1"} 438.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 101.0
+python_gc_collections_total{generation="1"} 9.0
+python_gc_collections_total{generation="2"} 0.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="11",patchlevel="14",version="3.11.14"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 3.621888e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 4.4077056e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.76348531004e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 9.209999999999999
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 16.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP alarm_manager_alarms_total Total alarms processed
+# TYPE alarm_manager_alarms_total counter
+alarm_manager_alarms_total{severity="major"} 1.0
+alarm_manager_alarms_total{severity="warning"} 4.0
+alarm_manager_alarms_total{severity="info"} 2.0
+alarm_manager_alarms_total{severity="minor"} 2.0
+alarm_manager_alarms_total{severity="critical"} 2.0
+# HELP alarm_manager_alarms_created Total alarms processed
+# TYPE alarm_manager_alarms_created gauge
+alarm_manager_alarms_created{severity="major"} 1.7634854007786758e+09
+alarm_manager_alarms_created{severity="warning"} 1.7634855207978735e+09
+alarm_manager_alarms_created{severity="info"} 1.7634855508052022e+09
+alarm_manager_alarms_created{severity="minor"} 1.76348585485955e+09
+alarm_manager_alarms_created{severity="critical"} 1.7634861249175045e+09
+# HELP alarm_manager_active_alarms Active alarms
+# TYPE alarm_manager_active_alarms gauge
+alarm_manager_active_alarms{severity="major"} 1.0
+alarm_manager_active_alarms{severity="warning"} 4.0
+alarm_manager_active_alarms{severity="info"} 2.0
+alarm_manager_active_alarms{severity="minor"} 2.0
+alarm_manager_active_alarms{severity="critical"} 2.0

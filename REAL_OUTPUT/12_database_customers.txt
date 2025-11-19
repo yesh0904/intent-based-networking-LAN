@@ -1,0 +1,6 @@
+ id |        name        |       email       |    phone    |           address           |         created_at         |         updated_at         
+----+--------------------+-------------------+-------------+-----------------------------+----------------------------+----------------------------
+  1 | Acme Corporation   | admin@acme.com    | +1-555-0100 | 123 Business St, Tech City  | 2025-11-18 17:01:39.572713 | 2025-11-18 17:01:39.572713
+  2 | Global Telecom Inc | ops@globaltel.com | +1-555-0200 | 456 Network Ave, Cloud Town | 2025-11-18 17:01:39.572713 | 2025-11-18 17:01:39.572713
+(2 rows)
+

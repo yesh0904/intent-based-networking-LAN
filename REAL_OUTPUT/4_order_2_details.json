@@ -1,0 +1,11 @@
+{
+    "created_at": "Tue, 18 Nov 2025 17:13:49 GMT",
+    "customer_id": 1,
+    "customer_name": "Acme Corporation",
+    "id": 2,
+    "onap_request_id": "onap-bdf64ec96b66",
+    "service_id": 1,
+    "service_name": "5G Network Slice",
+    "status": "orchestrating",
+    "updated_at": "Tue, 18 Nov 2025 17:13:49 GMT"
+}

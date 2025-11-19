@@ -1,0 +1,43 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'customer-service'
+    static_configs:
+      - targets: ['customer-service:8001']
+    metrics_path: '/metrics'
+
+  - job_name: 'catalog-service'
+    static_configs:
+      - targets: ['catalog-service:8002']
+    metrics_path: '/metrics'
+
+  - job_name: 'order-service'
+    static_configs:
+      - targets: ['order-service:8003']
+    metrics_path: '/metrics'
+
+  - job_name: 'billing-service'
+    static_configs:
+      - targets: ['billing-service:8004']
+    metrics_path: '/metrics'
+
+  - job_name: 'onap-integration'
+    static_configs:
+      - targets: ['onap-integration:8006']
+    metrics_path: '/metrics'
+
+  - job_name: 'alarm-manager'
+    static_configs:
+      - targets: ['alarm-manager:8007']
+    metrics_path: '/metrics'
+
+  - job_name: 'assurance-service'
+    static_configs:
+      - targets: ['assurance-service:8008']
+    metrics_path: '/metrics'
+
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']

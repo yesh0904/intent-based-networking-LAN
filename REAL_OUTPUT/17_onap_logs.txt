@@ -1,0 +1,51 @@
+time="2025-11-18T22:51:49+05:30" level=warning msg="/Users/sravankumar/Desktop/Kiro/infra/local/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:13:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:13:49] "GET /health HTTP/1.1" 200 -
+oss-onap-integration  | INFO:__main__:Orchestration started: onap-bdf64ec96b66 for order 2
+oss-onap-integration  | INFO:werkzeug:172.18.0.14 - - [18/Nov/2025 17:13:49] "POST /api/orchestrate/service HTTP/1.1" 200 -
+oss-onap-integration  | INFO:__main__:Service deployed: onap-bdf64ec96b66
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:13:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:13:59] "GET /api/orchestrate/services HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:14:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:14:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:14:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:14:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:15:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:16:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:17:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:18:50] "GET /health HTTP/1.1" 200 -
+oss-onap-integration  | INFO:__main__:Orchestration started: onap-787164b94295 for order 3
+oss-onap-integration  | INFO:werkzeug:172.18.0.14 - - [18/Nov/2025 17:18:50] "POST /api/orchestrate/service HTTP/1.1" 200 -
+oss-onap-integration  | WARNING:__main__:Service deployment failed: onap-787164b94295
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:18:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:19:00] "GET /api/orchestrate/services HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:__main__:Orchestration started: onap-881c69262a97 for order 4
+oss-onap-integration  | INFO:werkzeug:172.18.0.14 - - [18/Nov/2025 17:19:58] "POST /api/orchestrate/service HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:19:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:__main__:Service deployed: onap-881c69262a97
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:20:59] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /api/orchestrate/services HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:02] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:14] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:29] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:172.18.0.4 - - [18/Nov/2025 17:21:44] "GET /metrics HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /api/orchestrate/services HTTP/1.1" 200 -
+oss-onap-integration  | INFO:werkzeug:167.82.56.223 - - [18/Nov/2025 17:21:48] "GET /metrics HTTP/1.1" 200 -

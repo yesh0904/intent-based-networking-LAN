@@ -1,0 +1,7 @@
+__consumer_offsets
+alarms.correlated
+monitoring.alarms
+order.created
+service.deployed
+service.deployment.failed
+service.status

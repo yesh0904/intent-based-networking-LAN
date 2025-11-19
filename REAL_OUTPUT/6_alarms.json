@@ -1,0 +1,112 @@
+[
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:20:54 GMT",
+        "id": 39,
+        "message": "Network Latency detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "warning",
+        "source": "device-7",
+        "type": "network_latency"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:18:55 GMT",
+        "id": 35,
+        "message": "No message",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "warning",
+        "source": "unknown",
+        "type": "generic"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:16:54 GMT",
+        "id": 30,
+        "message": "Memory High detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "minor",
+        "source": "device-9",
+        "type": "memory_high"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:15:54 GMT",
+        "id": 28,
+        "message": "Cpu High detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "critical",
+        "source": "device-7",
+        "type": "cpu_high"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:15:24 GMT",
+        "id": 27,
+        "message": "Disk Full detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "critical",
+        "source": "device-7",
+        "type": "disk_full"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:13:24 GMT",
+        "id": 23,
+        "message": "Service Down detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "info",
+        "source": "device-8",
+        "type": "service_down"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:12:54 GMT",
+        "id": 22,
+        "message": "Network Latency detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "warning",
+        "source": "device-9",
+        "type": "network_latency"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:10:54 GMT",
+        "id": 18,
+        "message": "Memory High detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "minor",
+        "source": "device-7",
+        "type": "memory_high"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:05:50 GMT",
+        "id": 8,
+        "message": "Service Down detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "info",
+        "source": "device-1",
+        "type": "service_down"
+    },
+    {
+        "acknowledged": false,
+        "created_at": "Tue, 18 Nov 2025 17:05:20 GMT",
+        "id": 7,
+        "message": "Memory High detected",
+        "resolved_at": null,
+        "service_instance_id": null,
+        "severity": "warning",
+        "source": "device-10",
+        "type": "memory_high"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "description": "Dedicated 5G network slice with guaranteed bandwidth",
+        "id": 1,
+        "name": "5G Network Slice",
+        "price": "5000.00",
+        "sla_target": "99.99",
+        "type": "network"
+    },
+    {
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "description": "Multi-access edge computing resources",
+        "id": 4,
+        "name": "Edge Computing",
+        "price": "8000.00",
+        "sla_target": "99.99",
+        "type": "compute"
+    },
+    {
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "description": "Massive IoT device connectivity platform",
+        "id": 3,
+        "name": "IoT Connectivity",
+        "price": "3000.00",
+        "sla_target": "99.90",
+        "type": "iot"
+    },
+    {
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "description": "Voice over LTE with HD calling",
+        "id": 2,
+        "name": "VoLTE Service",
+        "price": "1500.00",
+        "sla_target": "99.95",
+        "type": "voice"
+    }
+]

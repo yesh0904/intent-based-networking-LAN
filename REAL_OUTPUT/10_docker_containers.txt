@@ -1,0 +1,14 @@
+NAME                       IMAGE                             COMMAND                  SERVICE                CREATED          STATUS                      PORTS
+oss-alarm-manager          local-alarm-manager               "python app.py"          alarm-manager          20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8007->8007/tcp, [::]:8007->8007/tcp
+oss-assurance-service      local-assurance-service           "python app.py"          assurance-service      20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8008->8008/tcp, [::]:8008->8008/tcp
+oss-billing-service        local-billing-service             "python app.py"          billing-service        20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8004->8004/tcp, [::]:8004->8004/tcp
+oss-catalog-service        local-catalog-service             "python app.py"          catalog-service        20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8002->8002/tcp, [::]:8002->8002/tcp
+oss-customer-service       local-customer-service            "python app.py"          customer-service       20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8001->8001/tcp, [::]:8001->8001/tcp
+oss-grafana                grafana/grafana:latest            "/run.sh"                grafana                20 minutes ago   Up 20 minutes               0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+oss-kafka                  confluentinc/cp-kafka:7.5.0       "/etc/confluent/dock…"   kafka                  20 minutes ago   Up 20 minutes (healthy)     0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp
+oss-monitoring-simulator   local-monitoring-simulator        "python simulator.py"    monitoring-simulator   20 minutes ago   Up 19 minutes               
+oss-onap-integration       local-onap-integration            "python app.py"          onap-integration       20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8006->8006/tcp, [::]:8006->8006/tcp
+oss-order-service          local-order-service               "python app.py"          order-service          20 minutes ago   Up 19 minutes (unhealthy)   0.0.0.0:8003->8003/tcp, [::]:8003->8003/tcp
+oss-postgres               postgres:15-alpine                "docker-entrypoint.s…"   postgres               20 minutes ago   Up 20 minutes (healthy)     0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+oss-prometheus             prom/prometheus:latest            "/bin/prometheus --c…"   prometheus             20 minutes ago   Up 20 minutes               0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+oss-zookeeper              confluentinc/cp-zookeeper:7.5.0   "/etc/confluent/dock…"   zookeeper              20 minutes ago   Up 20 minutes               0.0.0.0:2181->2181/tcp, [::]:2181->2181/tcp

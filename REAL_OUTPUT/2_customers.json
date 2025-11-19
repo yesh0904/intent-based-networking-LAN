@@ -1,0 +1,20 @@
+[
+    {
+        "address": "123 Business St, Tech City",
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "email": "admin@acme.com",
+        "id": 1,
+        "name": "Acme Corporation",
+        "phone": "+1-555-0100",
+        "updated_at": "Tue, 18 Nov 2025 17:01:39 GMT"
+    },
+    {
+        "address": "456 Network Ave, Cloud Town",
+        "created_at": "Tue, 18 Nov 2025 17:01:39 GMT",
+        "email": "ops@globaltel.com",
+        "id": 2,
+        "name": "Global Telecom Inc",
+        "phone": "+1-555-0200",
+        "updated_at": "Tue, 18 Nov 2025 17:01:39 GMT"
+    }
+]

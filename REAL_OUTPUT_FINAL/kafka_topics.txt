@@ -1,0 +1,1 @@
+./FINAL_EXECUTION_GUIDE.sh: line 164: docker: command not found

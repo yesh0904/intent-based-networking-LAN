@@ -1,0 +1,60 @@
+{
+  "dashboard": {
+    "title": "OSS/BSS Service Health",
+    "tags": ["oss", "bss", "health"],
+    "timezone": "browser",
+    "panels": [
+      {
+        "id": 1,
+        "title": "Total Orders",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "order_service_orders_total",
+            "refId": "A"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 6, "x": 0, "y": 0}
+      },
+      {
+        "id": 2,
+        "title": "Active Alarms by Severity",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "alarm_manager_active_alarms",
+            "refId": "A",
+            "legendFormat": "{{severity}}"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 6, "y": 0}
+      },
+      {
+        "id": 3,
+        "title": "ONAP Orchestrations",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "onap_orchestrations_total",
+            "refId": "A"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 6, "x": 18, "y": 0}
+      },
+      {
+        "id": 4,
+        "title": "SLA Violations",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "rate(assurance_sla_violations_total[5m])",
+            "refId": "A"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8}
+      }
+    ],
+    "schemaVersion": 16,
+    "version": 1
+  }
+}

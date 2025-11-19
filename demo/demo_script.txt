@@ -1,0 +1,293 @@
+=================================================================
+OSS/BSS PROTOTYPE - LIVE DEMO SCRIPT (5-10 Minutes)
+=================================================================
+
+ELEVATOR PITCH (30 seconds):
+"This is a complete end-to-end OSS/BSS prototype demonstrating telecom
+service orchestration. When a customer orders a service, it triggers
+ONAP orchestration, deploys the service, monitors it in real-time,
+processes alarms through Kafka, evaluates SLA compliance, and updates
+the dashboard—all automatically."
+
+=================================================================
+DEMO STEPS
+=================================================================
+
+-------------------------------------------------------------------
+STEP 1: Show System Architecture (1 minute)
+-------------------------------------------------------------------
+
+[Open: docs/architecture.md or architecture slide]
+
+SAY: "The system has three layers:
+- BSS layer handles customer orders and billing
+- OSS layer manages service orchestration and monitoring
+- Infrastructure layer provides Kafka messaging and PostgreSQL storage"
+
+POINT OUT:
+- 8 microservices
+- Event-driven architecture with Kafka
+- Real-time monitoring with Prometheus and Grafana
+
+-------------------------------------------------------------------
+STEP 2: Verify All Services Running (1 minute)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+cd infra/local
+docker-compose ps
+```
+
+SAY: "All 15 containers are running: microservices, database, Kafka,
+monitoring stack, and frontend."
+
+SHOW: Green "Up" status for all services
+
+-------------------------------------------------------------------
+STEP 3: Open Dashboard (30 seconds)
+-------------------------------------------------------------------
+
+BROWSER: http://localhost:8080
+
+SAY: "This is the customer-facing dashboard where users can order
+services and monitor their status."
+
+SHOW:
+- Service catalog dropdown
+- Customer selection
+- Existing orders (if any)
+
+-------------------------------------------------------------------
+STEP 4: Create Service Order (2 minutes)
+-------------------------------------------------------------------
+
+IN DASHBOARD:
+1. Select "Acme Corporation" as customer
+2. Select "5G Network Slice" service ($5000)
+3. Click "Create Order"
+
+SAY: "I'm ordering a 5G network slice. Watch the status change
+in real-time."
+
+OBSERVE:
+- Order appears with status "pending"
+- Status changes to "orchestrating" within 2-3 seconds
+- After 5-10 seconds, status becomes "completed"
+
+ALTERNATIVE (if dashboard has issues):
+```bash
+curl -X POST http://localhost:8003/api/orders \
+  -H "Content-Type: application/json" \
+  -d '{"customer_id": 1, "service_id": 1}'
+```
+
+-------------------------------------------------------------------
+STEP 5: Show ONAP Orchestration (1 minute)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+curl http://localhost:8006/api/orchestrate/services | jq .
+```
+
+SAY: "The ONAP integration service received the orchestration request
+and simulated VNF deployment. In production, this would deploy actual
+network functions."
+
+SHOW:
+- request_id
+- status: "completed"
+- deployment_id
+
+LOGS (optional):
+```bash
+docker-compose logs onap-integration | tail -20
+```
+
+-------------------------------------------------------------------
+STEP 6: Show Real-Time Monitoring (1 minute)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+curl http://localhost:8007/api/alarms?limit=5 | jq .
+```
+
+SAY: "The monitoring simulator generates SNMP-style alarms every 30
+seconds. The alarm manager processes and correlates them."
+
+SHOW:
+- Multiple alarms with different severities
+- Timestamps
+- Service instance associations
+
+-------------------------------------------------------------------
+STEP 7: Show Grafana Dashboard (1 minute)
+-------------------------------------------------------------------
+
+BROWSER: http://localhost:3000
+LOGIN: admin / admin
+
+NAVIGATE TO: "OSS/BSS Service Health" dashboard
+
+SAY: "Grafana visualizes all metrics in real-time."
+
+SHOW:
+- Total orders counter
+- Active alarms by severity
+- ONAP orchestrations
+- SLA violations graph
+
+-------------------------------------------------------------------
+STEP 8: Show Kafka Event Streaming (1 minute)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+docker exec -it oss-kafka kafka-topics --list --bootstrap-server localhost:9092
+```
+
+SAY: "Kafka provides the event backbone. Let's see the topics."
+
+SHOW TOPICS:
+- order.created
+- service.deployed
+- monitoring.alarms
+- alarms.correlated
+- service.status
+
+CONSUME MESSAGES (optional):
+```bash
+docker exec -it oss-kafka kafka-console-consumer \
+  --bootstrap-server localhost:9092 \
+  --topic monitoring.alarms \
+  --from-beginning \
+  --max-messages 3
+```
+
+-------------------------------------------------------------------
+STEP 9: Show Database (30 seconds)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+docker exec -it oss-postgres psql -U ossuser -d ossdb -c \
+  "SELECT id, customer_id, service_id, status, created_at FROM service_orders ORDER BY id DESC LIMIT 5;"
+```
+
+SAY: "All data is persisted in PostgreSQL."
+
+SHOW: Recent orders with their status
+
+-------------------------------------------------------------------
+STEP 10: Run Integration Test (1 minute)
+-------------------------------------------------------------------
+
+COMMAND:
+```bash
+cd ../../tests
+./integration_smoke_test.sh
+```
+
+SAY: "This automated test verifies the complete end-to-end workflow:
+order creation, orchestration, monitoring, and alarm processing."
+
+SHOW: Test passes with green checkmarks
+
+-------------------------------------------------------------------
+STEP 11: Show Prometheus Metrics (30 seconds)
+-------------------------------------------------------------------
+
+BROWSER: http://localhost:9090
+
+QUERY: order_service_orders_total
+
+SAY: "Prometheus collects metrics from all services. This shows
+total orders created."
+
+SHOW: Metric value and graph
+
+-------------------------------------------------------------------
+STEP 12: Wrap Up (30 seconds)
+-------------------------------------------------------------------
+
+SAY: "In summary, this prototype demonstrates:
+✓ Complete OSS/BSS workflow
+✓ ONAP orchestration integration
+✓ Real-time event streaming with Kafka
+✓ Alarm management and SLA assurance
+✓ Production-ready monitoring and observability
+
+The system is containerized, scalable, and ready for AWS deployment."
+
+=================================================================
+BACKUP COMMANDS (if something fails)
+=================================================================
+
+# Restart all services
+docker-compose restart
+
+# Check specific service logs
+docker-compose logs -f order-service
+
+# Manually create order
+curl -X POST http://localhost:8003/api/orders \
+  -H "Content-Type: application/json" \
+  -d '{"customer_id": 1, "service_id": 1}'
+
+# Check service health
+curl http://localhost:8003/health
+
+# View all customers
+curl http://localhost:8001/api/customers | jq .
+
+# View service catalog
+curl http://localhost:8002/api/catalog | jq .
+
+=================================================================
+EXPECTED DEMO FLOW TIMING
+=================================================================
+
+0:00 - 0:30   Introduction & Elevator Pitch
+0:30 - 1:30   Architecture Overview
+1:30 - 2:00   Verify Services Running
+2:00 - 2:30   Open Dashboard
+2:30 - 4:30   Create Order & Watch Status
+4:30 - 5:30   Show ONAP Orchestration
+5:30 - 6:30   Show Monitoring & Alarms
+6:30 - 7:30   Show Grafana Dashboard
+7:30 - 8:30   Show Kafka Topics
+8:30 - 9:00   Show Database
+9:00 - 10:00  Run Integration Test
+10:00 - 10:30 Wrap Up
+
+TOTAL: 10 minutes (can be shortened to 5 by skipping optional steps)
+
+=================================================================
+QUESTIONS & ANSWERS
+=================================================================
+
+Q: "How does this scale?"
+A: "All services are stateless and can scale horizontally. Kafka
+provides distributed messaging, and PostgreSQL can use read replicas."
+
+Q: "What about security?"
+A: "We use JWT authentication, environment variables for secrets,
+and in production would add TLS, API gateway, and AWS Secrets Manager."
+
+Q: "Can this work with real ONAP?"
+A: "Yes, the ONAP integration service has a 'real' mode that can
+connect to actual ONAP APIs. The mock mode is for demo purposes."
+
+Q: "How long did this take to build?"
+A: "The architecture was designed for rapid deployment. A team could
+implement this in 2-3 weeks with proper planning."
+
+Q: "What's the AWS deployment like?"
+A: "We provide Terraform templates for ECS, RDS, and MSK. It deploys
+to a multi-AZ setup with auto-scaling and CloudWatch monitoring."
+
+=================================================================
+END OF DEMO SCRIPT
+=================================================================

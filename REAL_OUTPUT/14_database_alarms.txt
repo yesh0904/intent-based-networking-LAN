@@ -1,0 +1,14 @@
+ id | service_instance_id | severity |      type       |         message          |  source   | acknowledged |         created_at         | resolved_at 
+----+---------------------+----------+-----------------+--------------------------+-----------+--------------+----------------------------+-------------
+ 39 |                     | warning  | network_latency | Network Latency detected | device-7  | f            | 2025-11-18 17:20:54.991433 | 
+ 35 |                     | warning  | generic         | No message               | unknown   | f            | 2025-11-18 17:18:55.867803 | 
+ 30 |                     | minor    | memory_high     | Memory High detected     | device-9  | f            | 2025-11-18 17:16:54.936364 | 
+ 28 |                     | critical | cpu_high        | Cpu High detected        | device-7  | f            | 2025-11-18 17:15:54.916912 | 
+ 27 |                     | critical | disk_full       | Disk Full detected       | device-7  | f            | 2025-11-18 17:15:24.914335 | 
+ 23 |                     | info     | service_down    | Service Down detected    | device-8  | f            | 2025-11-18 17:13:24.887408 | 
+ 22 |                     | warning  | network_latency | Network Latency detected | device-9  | f            | 2025-11-18 17:12:54.882115 | 
+ 18 |                     | minor    | memory_high     | Memory High detected     | device-7  | f            | 2025-11-18 17:10:54.856794 | 
+  8 |                     | info     | service_down    | Service Down detected    | device-1  | f            | 2025-11-18 17:05:50.802644 | 
+  7 |                     | warning  | memory_high     | Memory High detected     | device-10 | f            | 2025-11-18 17:05:20.795075 | 
+(10 rows)
+

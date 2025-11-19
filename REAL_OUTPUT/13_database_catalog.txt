@@ -1,0 +1,8 @@
+ id |       name       |                     description                      |  type   |  price  | sla_target |         created_at         
+----+------------------+------------------------------------------------------+---------+---------+------------+----------------------------
+  1 | 5G Network Slice | Dedicated 5G network slice with guaranteed bandwidth | network | 5000.00 |      99.99 | 2025-11-18 17:01:39.573291
+  2 | VoLTE Service    | Voice over LTE with HD calling                       | voice   | 1500.00 |      99.95 | 2025-11-18 17:01:39.573291
+  3 | IoT Connectivity | Massive IoT device connectivity platform             | iot     | 3000.00 |      99.90 | 2025-11-18 17:01:39.573291
+  4 | Edge Computing   | Multi-access edge computing resources                | compute | 8000.00 |      99.99 | 2025-11-18 17:01:39.573291
+(4 rows)
+
